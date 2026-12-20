@@ -5,7 +5,7 @@
 Я **AI-кодер**: превращаю идеи в рабочие проекты, ботов и веб-инструменты с помощью искусственного интеллекта. Люблю экосистему **Telegram**, фановые штуки и аккуратный минималистичный дизайн.
 
 🌐 **Сайт-визитка:** [aicod3d.netlify.app](https://aicod3d.netlify.app/)
-✈️ **Telegram:** [@citave](https://t.me)
+✈️ **Telegram:** [@citave](https://t.me/citave)
 
 ---
 
@@ -23,9 +23,9 @@ class Dev:
 
 ### 🚀 Избранные проекты
 
-* **[Telegram-Gift-Preview](https://github.com)** — примерка подарков для Telegram, позволяющая протестировать, как будут выглядеть ваши идеи.
-* **[Fun-Upgrader](https://github.com)** — фановый апгрейд с кастомными изображениями.
-* **[Axiom-Card-Custom](https://github.com)** — инструмент для кастомизации карточек в стиле Axiom.
+* **[Telegram-Gift-Preview](https://github.com/saykotrash/Telegram-Gift-Preview)** — примерка подарков для Telegram, позволяющая протестировать, как будут выглядеть ваши идеи.
+* **[Fun-Upgrader](https://github.com/saykotrash/Fun-Upgrader)** — фановый апгрейд с кастомными изображениями.
+* **[Axiom-Card-Custom](https://github.com/saykotrash/Axiom-Card-Custom)** — инструмент для кастомизации карточек в стиле Axiom.
 
 *(Больше репозиториев и экспериментов — ниже в закрепленных проектах)*
 
@@ -38,4 +38,4 @@ class Dev:
 ---
 
 ### 📬 Связаться со мной
-Открыт к интересным идеям и коллаборациям. Быстрее всего отвечаю в Telegram: **[@citave](https://t.me)**.
+Открыт к интересным идеям и коллаборациям. Быстрее всего отвечаю в Telegram: **[@citave](https://t.me/citave)**.
