@@ -1,16 +1,41 @@
-## Hi there 👋
+# Привет, я saykotrash 👋
 
-<!--
-**saykotrash/saykotrash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Coder · Python · Telegram · Open Source**
 
-Here are some ideas to get you started:
+Я **AI-кодер**: превращаю идеи в рабочие проекты, ботов и веб-инструменты с помощью искусственного интеллекта. Люблю экосистему **Telegram**, фановые штуки и аккуратный минималистичный дизайн.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Сайт-визитка:** [aicod3d.netlify.app](https://aicod3d.netlify.app/)
+✈️ **Telegram:** [@citave](https://t.me)
+
+---
+
+### 💻 О себе в коде
+
+```python
+class Dev:
+    name = "saykotrash"
+    role = "AI Coder"
+    focus = ["Telegram", "Tools", "Fun", "UI/Design"]
+    open_source = True
+```
+
+---
+
+### 🚀 Избранные проекты
+
+* **[Telegram-Gift-Preview](https://github.com)** — примерка подарков для Telegram, позволяющая протестировать, как будут выглядеть ваши идеи.
+* **[Fun-Upgrader](https://github.com)** — фановый апгрейд с кастомными изображениями.
+* **[Axiom-Card-Custom](https://github.com)** — инструмент для кастомизации карточек в стиле Axiom.
+
+*(Больше репозиториев и экспериментов — ниже в закрепленных проектах)*
+
+---
+
+### 🛠 Стек и подход
+* **Инструменты:** Python, AI-assisted coding, HTML/CSS/JS, UI-дизайн.
+* **Принцип работы:** Идея → Быстрый прототип с ИИ → Релиз в Open Source и доработка.
+
+---
+
+### 📬 Связаться со мной
+Открыт к интересным идеям и коллаборациям. Быстрее всего отвечаю в Telegram: **[@citave](https://t.me)**.
